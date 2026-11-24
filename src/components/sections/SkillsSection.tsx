@@ -2,6 +2,7 @@ import { Box, Chip, Stack, Typography } from "@mui/material";
 import { skills } from "../../data";
 
 import SectionTitle from "../common/SectionTitle";
+import Reveal from "../common/Reveal";
 
 export default function SkillsSection() {
   return (
@@ -13,8 +14,8 @@ export default function SkillsSection() {
       />
       <Box className="skills-grid" sx={{ mt: 5 }}>
         {skills.map((group, index) => (
+          <Reveal key={group.title} delay={index * 0.1}>
           <Box
-            key={group.title}
             sx={{ borderTop: 1, borderColor: "divider", pt: 3 }}
           >
             <Typography variant="caption" color="primary">
@@ -36,6 +37,7 @@ export default function SkillsSection() {
               ))}
             </Stack>
           </Box>
+          </Reveal>
         ))}
       </Box>
     </Box>

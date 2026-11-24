@@ -53,36 +53,6 @@ a {
   padding-block: var(--section-space);
   scroll-margin-top: 100px;
 }
-.hero {
-  display: grid;
-  grid-template-columns: 1.35fr 1fr;
-  align-items: center;
-  gap: 64px;
-  position: relative;
-  padding-top: 75px;
-  padding-bottom: 110px;
-  min-height: 740px;
-}
-.portrait {
-  width: 100%;
-  max-width: 440px;
-  height: auto;
-  aspect-ratio: 1;
-  object-fit: cover;
-  object-position: center;
-  border-radius: 50%;
-  display: block;
-  justify-self: center;
-}
-.explore {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  position: absolute;
-  bottom: 32px;
-  left: 0;
-  font-size: 12px;
-}
 .about-grid {
   display: grid;
   grid-template-columns: 1fr 1.35fr;
@@ -154,10 +124,6 @@ a {
   padding-block: 28px;
 }
 @media (max-width: 899px) {
-  .hero {
-    gap: 32px;
-    min-height: auto;
-  }
   .about-grid {
     gap: 40px;
   }
@@ -187,16 +153,6 @@ a {
   .section {
     padding-block: var(--section-mobile-space);
     scroll-margin-top: 80px;
-  }
-  .hero {
-    grid-template-columns: 1fr;
-    padding-top: 48px;
-    padding-bottom: 90px;
-    gap: 48px;
-  }
-  .portrait {
-    width: 85%;
-    max-width: 350px;
   }
   .about-grid,
   .skills-grid {

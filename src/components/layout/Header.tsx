@@ -30,7 +30,11 @@ export default function Header({ mode, onToggleTheme }: HeaderProps) {
           position: "sticky",
           top: 0,
           zIndex: 1100,
-          bgcolor: "background.default",
+          bgcolor: (t) =>
+            t.palette.mode === "dark"
+              ? "rgba(17, 24, 32, 0.72)"
+              : "rgba(245, 245, 239, 0.8)",
+          backdropFilter: "saturate(140%) blur(14px)",
           borderBottom: 1,
           borderColor: "divider",
         }}

@@ -1,6 +1,7 @@
 import { Box, Typography } from "@mui/material";
 import { profile } from "../../data";
 import LinkedInProfile from "../LinkedInProfile";
+import Reveal from "../common/Reveal";
 
 import SectionTitle from "../common/SectionTitle";
 
@@ -18,7 +19,7 @@ export default function AboutSection() {
           </>
         }
       />
-      <Box>
+      <Reveal delay={0.12}>
         <Typography
           variant="h3"
           sx={{ fontSize: { xs: "1.65rem", md: "2rem" }, mb: 3 }}
@@ -36,7 +37,7 @@ export default function AboutSection() {
           </Typography>
         ))}
         <LinkedInProfile />
-      </Box>
+      </Reveal>
     </Box>
   );
 }

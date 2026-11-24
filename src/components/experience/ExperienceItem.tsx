@@ -1,12 +1,14 @@
 import { Box, Chip, Stack, Typography } from "@mui/material";
 
 import type { Experience } from "../../data";
+import Reveal from "../common/Reveal";
 export default function ExperienceItem({
   experience,
 }: {
   experience: Experience;
 }) {
   return (
+    <Reveal>
     <Box
       component="article"
       className="experience-row"
@@ -49,5 +51,6 @@ export default function ExperienceItem({
         </Stack>
       </Box>
     </Box>
+    </Reveal>
   );
 }

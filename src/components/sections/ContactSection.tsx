@@ -5,12 +5,14 @@ import { Box, Button, Stack, Typography } from "@mui/material";
 import { profile, social } from "../../data";
 
 import { externalLinkProps as external } from "../../utils/links";
+import Reveal from "../common/Reveal";
 
 export default function ContactSection() {
   return (
     <Box component="section" id="contato" className="section contact-section">
+      <Reveal>
       <Typography className="eyebrow" color="primary">
-        06 / VAMOS CONVERSAR
+        CAP. 06 — O PRÓXIMO CAPÍTULO
       </Typography>
       <Typography
         variant="h2"
@@ -55,6 +57,7 @@ export default function ContactSection() {
           GitHub
         </Button>
       </Stack>
+      </Reveal>
     </Box>
   );
 }

@@ -9,6 +9,7 @@ import {
   Typography,
 } from "@mui/material";
 import { type Project } from "../../data";
+import Reveal from "../common/Reveal";
 
 interface ProjectCardProps {
   project: Project;
@@ -21,13 +22,15 @@ export default function ProjectCard({
   onSelect,
 }: ProjectCardProps) {
   return (
-    <Card variant="outlined" className="project-card">
+    <Reveal delay={(index % 3) * 0.1} className="reveal-fill">
+    <Card variant="outlined" className="project-card" sx={{ height: "100%" }}>
       <CardActionArea
         onClick={() => onSelect(project)}
         aria-haspopup="dialog"
         sx={{ height: "100%" }}
       >
         <Box className="project-image-wrap">
+          <Box className="project-image-shade" aria-hidden="true" />
           <Box
             component="img"
             src={project.image}
@@ -78,5 +81,6 @@ export default function ProjectCard({
         </CardContent>
       </CardActionArea>
     </Card>
+    </Reveal>
   );
 }

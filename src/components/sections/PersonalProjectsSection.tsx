@@ -4,9 +4,11 @@ import { Box, Button, Typography } from "@mui/material";
 import { social } from "../../data";
 
 import { externalLinkProps as external } from "../../utils/links";
+import Reveal from "../common/Reveal";
 
 export default function PersonalProjectsSection() {
   return (
+    <Reveal>
     <Box
       component="section"
       id="projetos"
@@ -15,7 +17,7 @@ export default function PersonalProjectsSection() {
     >
       <Box>
         <Typography className="eyebrow" color="primary">
-          05 / PROJETOS PESSOAIS
+          CAP. 05 — PROJETOS PESSOAIS
         </Typography>
         <Typography
           variant="h2"
@@ -40,5 +42,6 @@ export default function PersonalProjectsSection() {
         Explorar GitHub
       </Button>
     </Box>
+    </Reveal>
   );
 }
